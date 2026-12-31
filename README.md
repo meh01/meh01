@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Mahdi
 
-<!--
-**meh01/meh01** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build Windows trading software with clear risk limits and no profit promises.
 
-Here are some ideas to get you started:
+<a href="https://github.com/meh01/TradingBotAi"><img src="https://raw.githubusercontent.com/meh01/TradingBotAi/main/assets/banner.png" alt="QuantumEdgeAI, a MetaTrader 5 trading bot" width="100%"></a>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[QuantumEdgeAI](https://github.com/meh01/TradingBotAi)**: a MetaTrader 5 trading bot with Smart Money Concepts signals, position sizing and daily loss limits.
+
+**[Quotex OTC AI Scalper](https://github.com/meh01/Quotex-Bot-Qxbroker)**: a Windows app for one-minute OTC charts. High risk: please read the warnings first.
+
+**Licences, trials and support:** [Telegram @mahdi_midi](https://t.me/mahdi_midi)
+
+Trading can lose money. Nothing here is financial advice.
